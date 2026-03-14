@@ -14,6 +14,9 @@ app
     next();
   })
   .use('/professional', professionalRoutes);
+  app.get("/", (req, res) => {
+  res.send("CSE341 API is running");
+});
 
 mongodb.initDb((err, mongodb) => {
   if (err) {
